@@ -58,3 +58,7 @@ some features important for visual communication:
 - finally, the _unread_ indicator is positioned slightly outside the inner
   section, so that it belongs to the card itself, not its content, therefore
   it is easier to spot at a glance.
+
+# UI Networking
+
+# TypeScript in UI
