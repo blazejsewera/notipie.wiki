@@ -63,9 +63,63 @@ some features important for visual communication:
 
 # UI Networking
 
+The nature of notifications required me to use both REST data fetching and
+asynchronous data pushes from the backend. For the latter, I decided to use
+WebSockets, a standard defined in [RFC6455]<!-- [^1] -->, and [RxJS]<!-- [^1] -->, 
+an implementation of [ReactiveX library]<!-- [^1] -->.
+
+[RxJS]: https://rxjs.dev/
+[RFC6455]: https://www.rfc-editor.org/rfc/rfc6455.html
+[ReactiveX library]: https://reactivex.io/
+
+## REST data fetching
+
+I used simple REST requests for fetching the notifications that are already on
+the backend server. The standard [Fetch browser API]<!-- [^1] --> was sufficient
+for the task.
+
+[Fetch browser API]: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+
+## Reactive Raven
+
+This project was an experiment on using RxJS for all real-time data fetching,
+enabling the separation of concerns in the code and decoupling the state
+management implementation from the networking implementation.
+
+More of the reasons for making such an experiment are in
+[this section](https://github.com/blazejsewera/reactive-raven#the-why).
+
+# State management in UI
+
+To simplify the frontend code, I needed to use a single source of truth for the
+data. I used both [Redux]<!-- [^1] -->, and [Zustand]<!-- [^1] --> for this task
+as _store_ implementations, and Zustand came on top as a simpler solution for my
+application.
+
+[Redux]: https://redux.js.org/
+[Zustand]: https://github.com/pmndrs/zustand
+
+## Redux
+
+Redux is great for big applications with lots of components. Being one of the
+most popular state management libraries for React, it was my first choice.
+
+Unfortunately, it required me to write a lot of boilerplate code, and thus was
+not easily maintainable for a smaller project like Notipie.
+
+## Zustand
+
+Zustand is a lot simpler than Redux, requires a lot less boilerplate code, and
+was sufficient for my application. I migrated to it in [commit `8c1fd29`], and
+it reduced the lines of code by over 200. I did not however give up the
+connected components, as they provide better testability and separation of
+concerns, which is worth a bit extra code for that.
+
+[commit `8c1fd29`]: https://github.com/blazejsewera/notipie/commit/8c1fd29eaf63807bd502500cf639b5190a75d51a
+
 # TypeScript in UI
 
-I decided to use TypeScript in my project for the frontend part, because of its
+I decided to use TypeScript in my project for the frontend part because of its
 type checking tools, huge popularity, and a growing demand for in on the job
 market.
 
