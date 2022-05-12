@@ -61,7 +61,22 @@ some features important for visual communication:
   section, so that it belongs to the card itself, not its content, therefore
   it is easier to spot at a glance.
 
-# UI Networking
+# UI component library
+
+When choosing the library for the UI components, I considered:
+
+- [React]<!-- [^1] -->,
+- [Vue.js]<!-- [^1] -->,
+- and [Angular]<!-- [^1] -->.
+
+All those libraries are very popular, so I chose React, because I had the most
+experience with it in my professional work.
+
+[React]: https://reactjs.org/
+[Vue.js]: https://vuejs.org/
+[Angular]: https://angular.io/
+
+# UI networking
 
 The nature of notifications required me to use both REST data fetching and
 asynchronous data pushes from the backend. For the latter, I decided to use

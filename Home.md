@@ -12,6 +12,7 @@ The backend is placed in the `core` directory. Jump to:
 The frontend is placed in the `ui` directory. Jump to:
 
 - [Design of the interface](ui#ui-design)
+- [UI component library](ui#ui-component-library)
 - [Networking and reactive data flow](ui#ui-networking)
 - [State management](ui#state-management-in-ui)
 - [TypeScript in ui](ui#typescript-in-ui)
