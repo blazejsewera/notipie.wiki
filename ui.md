@@ -192,7 +192,7 @@ and short bundle times.
 ## Snowpack and Vite
 
 I started with [Snowpack]<!-- [^1] --> and used it until I decided to move to
-[Vite]<!-- [^1] --> in commit [`13f7967`].
+[Vite]<!-- [^1] --> in [commit `13f7967`].
 
 Snowpack offered both hot module reloading and short bundle times, however,
 there were some minor problems from time to time, the project had a slow
@@ -208,7 +208,7 @@ maintain the project and mentioned Vite as a good alternative for it.
 
 [Snowpack]: https://www.snowpack.dev
 [Vite]: https://vitejs.dev
-[`13f7967`]: https://github.com/blazejsewera/notipie/commit/13f79674d26ee38f4da82394915723e38460873e
+[commit `13f7967`]: https://github.com/blazejsewera/notipie/commit/13f79674d26ee38f4da82394915723e38460873e
 [Reactive Raven]: https://github.com/blazejsewera/reactive-raven
 [project's Readme document (commit `45456aa`)]: https://github.com/FredKSchott/snowpack/blob/45456aa14978460afcb5ce20f7296556d22c7595/README.md
 
