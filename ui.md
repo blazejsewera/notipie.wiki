@@ -5,14 +5,16 @@ complexity of the interface.
 
 ## Inspirations
 
-My main inspirations for the interface were
-[Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
-and [Google's Material Design](https://material.io),
-but by far the most inspiration was taken from
-[Github Primer](https://primer.style).
+My main inspirations for the interface were [Apple Human Interface
+Guidelines]<!-- [^1] --> and [Google's Material Design]<!-- [^1] -->, but by far
+the most inspiration was taken from [Github Primer]<!-- [^1] -->.
 
 I tried to break down what is useful, what is unnecessary in my project, and
 extract only the essentials for my design.
+
+[Apple Human Interface Guidelines]: https://developer.apple.com/design/human-interface-guidelines/
+[Google's Material Design]: https://material.io
+[Github Primer]: https://primer.style
 
 ## Final design
 
@@ -62,3 +64,83 @@ some features important for visual communication:
 # UI Networking
 
 # TypeScript in UI
+
+I decided to use TypeScript in my project for the frontend part, because of its
+type checking tools, huge popularity, and a growing demand for in on the job
+market.
+
+## Choosing the language
+
+When choosing which language to use in the UI, I considered a couple of options:
+
+- plain JavaScript,
+- TypeScript,
+- Elm,
+- and CoffeeScript.
+
+I immediately discarded the last two, due to their smaller popularity compared
+to JavaScript or TypeScript.
+
+The featureset of the language was also very important to me. JavaScript is by
+far the most popular, but it lacks type annotations or pre-runtime type
+checking. TypeScript and Elm turned out to be winners in the type checking
+toolchain.
+
+TypeScript also has a big advantage of being very similar to plain JavaScript,
+so the transpiled code is very readable.
+
+A big factor was general trend of language's popularity growth. TypeScript was a
+clear winner in this scenario, being third most loved language and second most
+wanted language in the [Stack Overflow Developer Survey 2021]<!-- [^1] -->.
+It was only beaten by Rust and Clojure in the _Most Loved_ section, both of
+which are non-frontend languages, and Python in the _Most Wanted_ section, which
+is also not a frontend language.
+
+Another report confirming the growing popularity of TypeScript is
+[Github Octoverse Report 2021]<!-- [^1] -->. Since 2017 it beat Ruby, C, C++,
+C#, Shell, and PHP and is, as of 2021, fourth top language on Github.
+
+[Stack Overflow Developer Survey 2021]: https://insights.stackoverflow.com/survey/2021#most-loved-dreaded-and-wanted-language-want
+[Github Octoverse Report 2021]: https://octoverse.github.com/#top-languages-over-the-years
+
+## Working with TypeScript
+
+Starting with TypeScript was fairly easy, the toolchain was included in the
+project creation scripts. Most dependencies had good TypeScript annotations, or
+they were completely written in TypeScript, which was very helpful for
+maintaining type safety.
+
+Learning the language was also very easy. I was already familiar with
+JavaScript, so I only needed to learn the type annotations, which were very
+intuitive to use.
+
+# Build system
+
+For the build and bundle software, I wanted to use something modern, with hot
+module reloading, easy to use setup scripts, customizable development server,
+and short bundle times.
+
+## Snowpack and Vite
+
+I started with [Snowpack]<!-- [^1] --> and used it until I decided to move to
+[Vite]<!-- [^1] --> in commit [`13f7967`].
+
+Snowpack offered both hot module reloading and short bundle times, however,
+there were some minor problems from time to time, the project had a slow
+development, and the alternative, Vite did not seem to have those problems.
+
+I tried Vite in my other project, [Reactive Raven], and the integration with
+React, TypeScript, Tailwind CSS, and other tools I used was seamless, therefore
+I decided to migrate to it in Notipie as well.
+
+On April 20th, 2022, Snowpack's maintainer stated in the
+[project's Readme document (commit `45456aa`)] that they would no longer
+maintain the project and mentioned Vite as a good alternative for it.
+
+[Snowpack]: https://www.snowpack.dev
+[Vite]: https://vitejs.dev
+[`13f7967`]: https://github.com/blazejsewera/notipie/commit/13f79674d26ee38f4da82394915723e38460873e
+[Reactive Raven]: https://github.com/blazejsewera/reactive-raven
+[project's Readme document (commit `45456aa`)]: https://github.com/FredKSchott/snowpack/blob/45456aa14978460afcb5ce20f7296556d22c7595/README.md
+
+<!-- [^1]: Retreived on 2022-05-12 -->

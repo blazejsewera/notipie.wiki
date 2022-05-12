@@ -75,19 +75,24 @@ with `_test.go` suffix, write a function starting with `Test`, and run
 up the test setup and I was ready to develop with TDD.
 
 Standard `net/http` package provides everything needed for setting up REST
-endpoints. Although I used [Gin](https://gin-gonic.com) for this, due to a
+endpoints. Although I used [Gin]<!-- [^1] --> for this, due to a
 simpler interface, I used status codes and HTTP client implementation from
 `net/http`.
+
+[Gin]: https://gin-gonic.com
 
 ### Third-party libraries
 
 Gin was great for writing REST endpoints, with `gin.Context` having easy
 access to standard-library-compatible fields, making it easily pluggable to
-other third-party libraries, like
-[Gorilla WebSockets](https://github.com/gorilla/websocket).
+other third-party libraries, like [Gorilla WebSockets]<!-- [^1] -->.
 
-[Zap](https://github.com/uber-go/zap) provided an excellent and performant way
-to log things in the backend. Structured logging, automatic serialization to
-JSON in production mode, and human-readable format in debug mode, paired with
-low or zero-allocation overhead, made it a perfect choice for logging in a
-microservice.
+[Zap]<!-- [^1] --> provided an excellent and performant way to log things in the
+backend. Structured logging, automatic serialization to JSON in production mode,
+and human-readable format in debug mode, paired with low or zero-allocation
+overhead, made it a perfect choice for logging in a microservice.
+
+[Gorilla WebSockets]: https://github.com/gorilla/websocket
+[Zap]: https://github.com/uber-go/zap
+
+<!-- [^1]: Retreived on 2022-05-12 -->
