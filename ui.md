@@ -125,12 +125,12 @@ not easily maintainable for a smaller project like Notipie.
 ## Zustand
 
 Zustand is a lot simpler than Redux, requires a lot less boilerplate code, and
-was sufficient for my application. I migrated to it in [commit `8c1fd29`], and
+was sufficient for my application. I migrated to it in [commit `7677d13`], and
 it reduced the lines of code by over 200. I did not however give up the
 connected components, as they provide better testability and separation of
 concerns, which is worth a bit extra code for that.
 
-[commit `8c1fd29`]: https://github.com/blazejsewera/notipie/commit/8c1fd29eaf63807bd502500cf639b5190a75d51a
+[commit `7677d13`]: https://github.com/blazejsewera/notipie/commit/7677d1335d23994d3563d7672982b5aaf72fbbca
 
 # TypeScript in UI
 
@@ -192,7 +192,7 @@ and short bundle times.
 ## Snowpack and Vite
 
 I started with [Snowpack]<!-- [^1] --> and used it until I decided to move to
-[Vite]<!-- [^1] --> in [commit `13f7967`].
+[Vite]<!-- [^1] --> in [commit `c11bc35`].
 
 Snowpack offered both hot module reloading and short bundle times, however,
 there were some minor problems from time to time, the project had a slow
@@ -208,7 +208,7 @@ maintain the project and mentioned Vite as a good alternative for it.
 
 [Snowpack]: https://www.snowpack.dev
 [Vite]: https://vitejs.dev
-[commit `13f7967`]: https://github.com/blazejsewera/notipie/commit/13f79674d26ee38f4da82394915723e38460873e
+[commit `c11bc35`]: https://github.com/blazejsewera/notipie/commit/c11bc35370f512f35d522a55fcd216c1c80ea75a
 [Reactive Raven]: https://github.com/blazejsewera/reactive-raven
 [project's Readme document (commit `45456aa`)]: https://github.com/FredKSchott/snowpack/blob/45456aa14978460afcb5ce20f7296556d22c7595/README.md
 
