@@ -98,11 +98,14 @@ for the task.
 ## Reactive Raven
 
 This project was an experiment on using RxJS for all real-time data fetching,
-enabling the separation of concerns in the code and decoupling the state
+enabling the separation of concerns in the code, and decoupling the state
 management implementation from the networking implementation.
 
 More of the reasons for making such an experiment are in
 [this section](https://github.com/blazejsewera/reactive-raven#the-why).
+
+This separation of concerns enabled me to migrate from Redux to Zustand as my
+_store_ implementation, as described in the next section.
 
 # State management in UI
 
@@ -144,8 +147,8 @@ When choosing which language to use in the UI, I considered a couple of options:
 
 - plain JavaScript,
 - TypeScript,
-- Elm,
-- and CoffeeScript.
+- Elm, and
+- CoffeeScript.
 
 I immediately discarded the last two, due to their smaller popularity compared
 to JavaScript or TypeScript.
